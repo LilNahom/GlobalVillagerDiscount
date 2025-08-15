@@ -1,0 +1,6 @@
+name: GlobalVillagerDiscount
+main: com.example.globaldiscount.Main
+version: 1.0
+api-version: '1.20'
+author: You
+description: Applies vanilla-like curing discounts globally to all players (even offline).
